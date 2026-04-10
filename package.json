@@ -8,9 +8,9 @@
   "main": "converter.coffee",
   "dependencies": {
     "spew": "~0.1.1",
-    "lodash": "~2.4.1",
+    "lodash": "~4.18.1",
     "numeral": "~1.5.3",
-    "string": "~1.9.0",
+    "string": "~3.3.3",
     "threads_a_gogo": "~0.1.7",
     "async": "~0.9.0"
   }
